@@ -1,0 +1,6 @@
+Issue,Records Found,Action Taken,Result
+Exact duplicate rows,25,Removed duplicate copies,500 unique records retained
+Repeated order IDs,25 IDs,Checked for different records,No conflicting records found
+Invalid dates,10 unique records,Moved to exceptions CSV,10 records preserved separately
+Missing unit_price,7 in clean file,Kept values blank,No estimated prices added
+Category formatting,4 standardized categories,Trimmed spaces and standardized capitalization,Accessories Electronics Home Office

@@ -1,5 +1,0 @@
-Test Case,Expected Result,Observed Result,Status,Evidence
-Clean record count,490,490,PASS,Terminal output
-Invalid dates in clean file,0,0,PASS,Terminal output
-Invalid-date exceptions,10,10,PASS,Terminal output
-Standardized categories,"Accessories; Electronics; Home; Office","Accessories; Electronics; Home; Office",PASS,Terminal output
